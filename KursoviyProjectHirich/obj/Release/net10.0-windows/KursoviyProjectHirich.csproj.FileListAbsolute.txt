@@ -62,12 +62,8 @@ C:\Users\pass\source\repos\KursoviyProjectHirich\KursoviyProjectHirich\bin\Relea
 C:\Users\pass\source\repos\KursoviyProjectHirich\KursoviyProjectHirich\bin\Release\net10.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
 C:\Users\pass\source\repos\KursoviyProjectHirich\KursoviyProjectHirich\obj\Release\net10.0-windows\KursoviyProjectHirich.csproj.AssemblyReference.cache
 C:\Users\pass\source\repos\KursoviyProjectHirich\KursoviyProjectHirich\obj\Release\net10.0-windows\MainWindow.baml
-C:\Users\pass\source\repos\KursoviyProjectHirich\KursoviyProjectHirich\obj\Release\net10.0-windows\Register.baml
-C:\Users\pass\source\repos\KursoviyProjectHirich\KursoviyProjectHirich\obj\Release\net10.0-windows\User_control.baml
 C:\Users\pass\source\repos\KursoviyProjectHirich\KursoviyProjectHirich\obj\Release\net10.0-windows\App.baml
 C:\Users\pass\source\repos\KursoviyProjectHirich\KursoviyProjectHirich\obj\Release\net10.0-windows\MainWindow.g.cs
-C:\Users\pass\source\repos\KursoviyProjectHirich\KursoviyProjectHirich\obj\Release\net10.0-windows\Register.g.cs
-C:\Users\pass\source\repos\KursoviyProjectHirich\KursoviyProjectHirich\obj\Release\net10.0-windows\User_control.g.cs
 C:\Users\pass\source\repos\KursoviyProjectHirich\KursoviyProjectHirich\obj\Release\net10.0-windows\App.g.cs
 C:\Users\pass\source\repos\KursoviyProjectHirich\KursoviyProjectHirich\obj\Release\net10.0-windows\KursoviyProjectHirich_MarkupCompile.cache
 C:\Users\pass\source\repos\KursoviyProjectHirich\KursoviyProjectHirich\obj\Release\net10.0-windows\KursoviyProjectHirich.g.resources
@@ -82,3 +78,9 @@ C:\Users\pass\source\repos\KursoviyProjectHirich\KursoviyProjectHirich\obj\Relea
 C:\Users\pass\source\repos\KursoviyProjectHirich\KursoviyProjectHirich\obj\Release\net10.0-windows\KursoviyProjectHirich.pdb
 C:\Users\pass\source\repos\KursoviyProjectHirich\KursoviyProjectHirich\obj\Release\net10.0-windows\KursoviyProjectHirich.genruntimeconfig.cache
 C:\Users\pass\source\repos\KursoviyProjectHirich\KursoviyProjectHirich\obj\Release\net10.0-windows\ref\KursoviyProjectHirich.dll
+C:\Users\pass\source\repos\KursoviyProjectHirich\KursoviyProjectHirich\bin\Release\net10.0-windows\MaterialDesignColors.dll
+C:\Users\pass\source\repos\KursoviyProjectHirich\KursoviyProjectHirich\bin\Release\net10.0-windows\MaterialDesignThemes.Wpf.dll
+C:\Users\pass\source\repos\KursoviyProjectHirich\KursoviyProjectHirich\bin\Release\net10.0-windows\Microsoft.Xaml.Behaviors.dll
+C:\Users\pass\source\repos\KursoviyProjectHirich\KursoviyProjectHirich\obj\Release\net10.0-windows\CustomDialog.baml
+C:\Users\pass\source\repos\KursoviyProjectHirich\KursoviyProjectHirich\obj\Release\net10.0-windows\CustomDialog.g.cs
+C:\Users\pass\source\repos\KursoviyProjectHirich\KursoviyProjectHirich\obj\Release\net10.0-windows\KursoviyProjectHirich_Content.g.cs

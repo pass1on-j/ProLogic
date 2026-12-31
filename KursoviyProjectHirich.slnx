@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="KursoviyProjectHirich/KursoviyProjectHirich.csproj" />
+  <Project Path="ProLogic.Tests/ProLogic.Tests.csproj" Id="8b955ec4-9e33-48f8-ba1e-7e15c1e7be5e" />
 </Solution>

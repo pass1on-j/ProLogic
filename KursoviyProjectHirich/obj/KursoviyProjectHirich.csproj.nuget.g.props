@@ -12,6 +12,184 @@
   <ItemGroup Condition=" '$(ExcludeRestorePackageImports)' != 'true' ">
     <SourceRoot Include="C:\Users\pass\.nuget\packages\" />
   </ItemGroup>
+  <ItemGroup Condition=" '$(ExcludeRestorePackageImports)' != 'true' ">
+    <Content Include="$(NuGetPackageRoot)materialdesignthemes\5.4.0\contentFiles\any\net10.0-windows7.0\Resources\Noto\NotoSans-Bold.ttf" Condition="Exists('$(NuGetPackageRoot)materialdesignthemes\5.4.0\contentFiles\any\net10.0-windows7.0\Resources\Noto\NotoSans-Bold.ttf')">
+      <NuGetPackageId>MaterialDesignThemes</NuGetPackageId>
+      <NuGetPackageVersion>5.4.0</NuGetPackageVersion>
+      <NuGetItemType>Content</NuGetItemType>
+      <Pack>false</Pack>
+      <Private>False</Private>
+      <Link>Resources\Noto\NotoSans-Bold.ttf</Link>
+    </Content>
+    <Content Include="$(NuGetPackageRoot)materialdesignthemes\5.4.0\contentFiles\any\net10.0-windows7.0\Resources\Noto\NotoSans-BoldItalic.ttf" Condition="Exists('$(NuGetPackageRoot)materialdesignthemes\5.4.0\contentFiles\any\net10.0-windows7.0\Resources\Noto\NotoSans-BoldItalic.ttf')">
+      <NuGetPackageId>MaterialDesignThemes</NuGetPackageId>
+      <NuGetPackageVersion>5.4.0</NuGetPackageVersion>
+      <NuGetItemType>Content</NuGetItemType>
+      <Pack>false</Pack>
+      <Private>False</Private>
+      <Link>Resources\Noto\NotoSans-BoldItalic.ttf</Link>
+    </Content>
+    <Content Include="$(NuGetPackageRoot)materialdesignthemes\5.4.0\contentFiles\any\net10.0-windows7.0\Resources\Noto\NotoSans-Italic.ttf" Condition="Exists('$(NuGetPackageRoot)materialdesignthemes\5.4.0\contentFiles\any\net10.0-windows7.0\Resources\Noto\NotoSans-Italic.ttf')">
+      <NuGetPackageId>MaterialDesignThemes</NuGetPackageId>
+      <NuGetPackageVersion>5.4.0</NuGetPackageVersion>
+      <NuGetItemType>Content</NuGetItemType>
+      <Pack>false</Pack>
+      <Private>False</Private>
+      <Link>Resources\Noto\NotoSans-Italic.ttf</Link>
+    </Content>
+    <Content Include="$(NuGetPackageRoot)materialdesignthemes\5.4.0\contentFiles\any\net10.0-windows7.0\Resources\Noto\NotoSans-Regular.ttf" Condition="Exists('$(NuGetPackageRoot)materialdesignthemes\5.4.0\contentFiles\any\net10.0-windows7.0\Resources\Noto\NotoSans-Regular.ttf')">
+      <NuGetPackageId>MaterialDesignThemes</NuGetPackageId>
+      <NuGetPackageVersion>5.4.0</NuGetPackageVersion>
+      <NuGetItemType>Content</NuGetItemType>
+      <Pack>false</Pack>
+      <Private>False</Private>
+      <Link>Resources\Noto\NotoSans-Regular.ttf</Link>
+    </Content>
+    <Content Include="$(NuGetPackageRoot)materialdesignthemes\5.4.0\contentFiles\any\net10.0-windows7.0\Resources\Roboto\Roboto-Black.ttf" Condition="Exists('$(NuGetPackageRoot)materialdesignthemes\5.4.0\contentFiles\any\net10.0-windows7.0\Resources\Roboto\Roboto-Black.ttf')">
+      <NuGetPackageId>MaterialDesignThemes</NuGetPackageId>
+      <NuGetPackageVersion>5.4.0</NuGetPackageVersion>
+      <NuGetItemType>Content</NuGetItemType>
+      <Pack>false</Pack>
+      <Private>False</Private>
+      <Link>Resources\Roboto\Roboto-Black.ttf</Link>
+    </Content>
+    <Content Include="$(NuGetPackageRoot)materialdesignthemes\5.4.0\contentFiles\any\net10.0-windows7.0\Resources\Roboto\Roboto-BlackItalic.ttf" Condition="Exists('$(NuGetPackageRoot)materialdesignthemes\5.4.0\contentFiles\any\net10.0-windows7.0\Resources\Roboto\Roboto-BlackItalic.ttf')">
+      <NuGetPackageId>MaterialDesignThemes</NuGetPackageId>
+      <NuGetPackageVersion>5.4.0</NuGetPackageVersion>
+      <NuGetItemType>Content</NuGetItemType>
+      <Pack>false</Pack>
+      <Private>False</Private>
+      <Link>Resources\Roboto\Roboto-BlackItalic.ttf</Link>
+    </Content>
+    <Content Include="$(NuGetPackageRoot)materialdesignthemes\5.4.0\contentFiles\any\net10.0-windows7.0\Resources\Roboto\Roboto-Bold.ttf" Condition="Exists('$(NuGetPackageRoot)materialdesignthemes\5.4.0\contentFiles\any\net10.0-windows7.0\Resources\Roboto\Roboto-Bold.ttf')">
+      <NuGetPackageId>MaterialDesignThemes</NuGetPackageId>
+      <NuGetPackageVersion>5.4.0</NuGetPackageVersion>
+      <NuGetItemType>Content</NuGetItemType>
+      <Pack>false</Pack>
+      <Private>False</Private>
+      <Link>Resources\Roboto\Roboto-Bold.ttf</Link>
+    </Content>
+    <Content Include="$(NuGetPackageRoot)materialdesignthemes\5.4.0\contentFiles\any\net10.0-windows7.0\Resources\Roboto\Roboto-BoldItalic.ttf" Condition="Exists('$(NuGetPackageRoot)materialdesignthemes\5.4.0\contentFiles\any\net10.0-windows7.0\Resources\Roboto\Roboto-BoldItalic.ttf')">
+      <NuGetPackageId>MaterialDesignThemes</NuGetPackageId>
+      <NuGetPackageVersion>5.4.0</NuGetPackageVersion>
+      <NuGetItemType>Content</NuGetItemType>
+      <Pack>false</Pack>
+      <Private>False</Private>
+      <Link>Resources\Roboto\Roboto-BoldItalic.ttf</Link>
+    </Content>
+    <Content Include="$(NuGetPackageRoot)materialdesignthemes\5.4.0\contentFiles\any\net10.0-windows7.0\Resources\Roboto\Roboto-Italic.ttf" Condition="Exists('$(NuGetPackageRoot)materialdesignthemes\5.4.0\contentFiles\any\net10.0-windows7.0\Resources\Roboto\Roboto-Italic.ttf')">
+      <NuGetPackageId>MaterialDesignThemes</NuGetPackageId>
+      <NuGetPackageVersion>5.4.0</NuGetPackageVersion>
+      <NuGetItemType>Content</NuGetItemType>
+      <Pack>false</Pack>
+      <Private>False</Private>
+      <Link>Resources\Roboto\Roboto-Italic.ttf</Link>
+    </Content>
+    <Content Include="$(NuGetPackageRoot)materialdesignthemes\5.4.0\contentFiles\any\net10.0-windows7.0\Resources\Roboto\Roboto-Light.ttf" Condition="Exists('$(NuGetPackageRoot)materialdesignthemes\5.4.0\contentFiles\any\net10.0-windows7.0\Resources\Roboto\Roboto-Light.ttf')">
+      <NuGetPackageId>MaterialDesignThemes</NuGetPackageId>
+      <NuGetPackageVersion>5.4.0</NuGetPackageVersion>
+      <NuGetItemType>Content</NuGetItemType>
+      <Pack>false</Pack>
+      <Private>False</Private>
+      <Link>Resources\Roboto\Roboto-Light.ttf</Link>
+    </Content>
+    <Content Include="$(NuGetPackageRoot)materialdesignthemes\5.4.0\contentFiles\any\net10.0-windows7.0\Resources\Roboto\Roboto-LightItalic.ttf" Condition="Exists('$(NuGetPackageRoot)materialdesignthemes\5.4.0\contentFiles\any\net10.0-windows7.0\Resources\Roboto\Roboto-LightItalic.ttf')">
+      <NuGetPackageId>MaterialDesignThemes</NuGetPackageId>
+      <NuGetPackageVersion>5.4.0</NuGetPackageVersion>
+      <NuGetItemType>Content</NuGetItemType>
+      <Pack>false</Pack>
+      <Private>False</Private>
+      <Link>Resources\Roboto\Roboto-LightItalic.ttf</Link>
+    </Content>
+    <Content Include="$(NuGetPackageRoot)materialdesignthemes\5.4.0\contentFiles\any\net10.0-windows7.0\Resources\Roboto\Roboto-Medium.ttf" Condition="Exists('$(NuGetPackageRoot)materialdesignthemes\5.4.0\contentFiles\any\net10.0-windows7.0\Resources\Roboto\Roboto-Medium.ttf')">
+      <NuGetPackageId>MaterialDesignThemes</NuGetPackageId>
+      <NuGetPackageVersion>5.4.0</NuGetPackageVersion>
+      <NuGetItemType>Content</NuGetItemType>
+      <Pack>false</Pack>
+      <Private>False</Private>
+      <Link>Resources\Roboto\Roboto-Medium.ttf</Link>
+    </Content>
+    <Content Include="$(NuGetPackageRoot)materialdesignthemes\5.4.0\contentFiles\any\net10.0-windows7.0\Resources\Roboto\Roboto-MediumItalic.ttf" Condition="Exists('$(NuGetPackageRoot)materialdesignthemes\5.4.0\contentFiles\any\net10.0-windows7.0\Resources\Roboto\Roboto-MediumItalic.ttf')">
+      <NuGetPackageId>MaterialDesignThemes</NuGetPackageId>
+      <NuGetPackageVersion>5.4.0</NuGetPackageVersion>
+      <NuGetItemType>Content</NuGetItemType>
+      <Pack>false</Pack>
+      <Private>False</Private>
+      <Link>Resources\Roboto\Roboto-MediumItalic.ttf</Link>
+    </Content>
+    <Content Include="$(NuGetPackageRoot)materialdesignthemes\5.4.0\contentFiles\any\net10.0-windows7.0\Resources\Roboto\Roboto-Regular.ttf" Condition="Exists('$(NuGetPackageRoot)materialdesignthemes\5.4.0\contentFiles\any\net10.0-windows7.0\Resources\Roboto\Roboto-Regular.ttf')">
+      <NuGetPackageId>MaterialDesignThemes</NuGetPackageId>
+      <NuGetPackageVersion>5.4.0</NuGetPackageVersion>
+      <NuGetItemType>Content</NuGetItemType>
+      <Pack>false</Pack>
+      <Private>False</Private>
+      <Link>Resources\Roboto\Roboto-Regular.ttf</Link>
+    </Content>
+    <Content Include="$(NuGetPackageRoot)materialdesignthemes\5.4.0\contentFiles\any\net10.0-windows7.0\Resources\Roboto\Roboto-Thin.ttf" Condition="Exists('$(NuGetPackageRoot)materialdesignthemes\5.4.0\contentFiles\any\net10.0-windows7.0\Resources\Roboto\Roboto-Thin.ttf')">
+      <NuGetPackageId>MaterialDesignThemes</NuGetPackageId>
+      <NuGetPackageVersion>5.4.0</NuGetPackageVersion>
+      <NuGetItemType>Content</NuGetItemType>
+      <Pack>false</Pack>
+      <Private>False</Private>
+      <Link>Resources\Roboto\Roboto-Thin.ttf</Link>
+    </Content>
+    <Content Include="$(NuGetPackageRoot)materialdesignthemes\5.4.0\contentFiles\any\net10.0-windows7.0\Resources\Roboto\Roboto-ThinItalic.ttf" Condition="Exists('$(NuGetPackageRoot)materialdesignthemes\5.4.0\contentFiles\any\net10.0-windows7.0\Resources\Roboto\Roboto-ThinItalic.ttf')">
+      <NuGetPackageId>MaterialDesignThemes</NuGetPackageId>
+      <NuGetPackageVersion>5.4.0</NuGetPackageVersion>
+      <NuGetItemType>Content</NuGetItemType>
+      <Pack>false</Pack>
+      <Private>False</Private>
+      <Link>Resources\Roboto\Roboto-ThinItalic.ttf</Link>
+    </Content>
+    <Content Include="$(NuGetPackageRoot)materialdesignthemes\5.4.0\contentFiles\any\net10.0-windows7.0\Resources\Roboto\RobotoCondensed-Bold.ttf" Condition="Exists('$(NuGetPackageRoot)materialdesignthemes\5.4.0\contentFiles\any\net10.0-windows7.0\Resources\Roboto\RobotoCondensed-Bold.ttf')">
+      <NuGetPackageId>MaterialDesignThemes</NuGetPackageId>
+      <NuGetPackageVersion>5.4.0</NuGetPackageVersion>
+      <NuGetItemType>Content</NuGetItemType>
+      <Pack>false</Pack>
+      <Private>False</Private>
+      <Link>Resources\Roboto\RobotoCondensed-Bold.ttf</Link>
+    </Content>
+    <Content Include="$(NuGetPackageRoot)materialdesignthemes\5.4.0\contentFiles\any\net10.0-windows7.0\Resources\Roboto\RobotoCondensed-BoldItalic.ttf" Condition="Exists('$(NuGetPackageRoot)materialdesignthemes\5.4.0\contentFiles\any\net10.0-windows7.0\Resources\Roboto\RobotoCondensed-BoldItalic.ttf')">
+      <NuGetPackageId>MaterialDesignThemes</NuGetPackageId>
+      <NuGetPackageVersion>5.4.0</NuGetPackageVersion>
+      <NuGetItemType>Content</NuGetItemType>
+      <Pack>false</Pack>
+      <Private>False</Private>
+      <Link>Resources\Roboto\RobotoCondensed-BoldItalic.ttf</Link>
+    </Content>
+    <Content Include="$(NuGetPackageRoot)materialdesignthemes\5.4.0\contentFiles\any\net10.0-windows7.0\Resources\Roboto\RobotoCondensed-Italic.ttf" Condition="Exists('$(NuGetPackageRoot)materialdesignthemes\5.4.0\contentFiles\any\net10.0-windows7.0\Resources\Roboto\RobotoCondensed-Italic.ttf')">
+      <NuGetPackageId>MaterialDesignThemes</NuGetPackageId>
+      <NuGetPackageVersion>5.4.0</NuGetPackageVersion>
+      <NuGetItemType>Content</NuGetItemType>
+      <Pack>false</Pack>
+      <Private>False</Private>
+      <Link>Resources\Roboto\RobotoCondensed-Italic.ttf</Link>
+    </Content>
+    <Content Include="$(NuGetPackageRoot)materialdesignthemes\5.4.0\contentFiles\any\net10.0-windows7.0\Resources\Roboto\RobotoCondensed-Light.ttf" Condition="Exists('$(NuGetPackageRoot)materialdesignthemes\5.4.0\contentFiles\any\net10.0-windows7.0\Resources\Roboto\RobotoCondensed-Light.ttf')">
+      <NuGetPackageId>MaterialDesignThemes</NuGetPackageId>
+      <NuGetPackageVersion>5.4.0</NuGetPackageVersion>
+      <NuGetItemType>Content</NuGetItemType>
+      <Pack>false</Pack>
+      <Private>False</Private>
+      <Link>Resources\Roboto\RobotoCondensed-Light.ttf</Link>
+    </Content>
+    <Content Include="$(NuGetPackageRoot)materialdesignthemes\5.4.0\contentFiles\any\net10.0-windows7.0\Resources\Roboto\RobotoCondensed-LightItalic.ttf" Condition="Exists('$(NuGetPackageRoot)materialdesignthemes\5.4.0\contentFiles\any\net10.0-windows7.0\Resources\Roboto\RobotoCondensed-LightItalic.ttf')">
+      <NuGetPackageId>MaterialDesignThemes</NuGetPackageId>
+      <NuGetPackageVersion>5.4.0</NuGetPackageVersion>
+      <NuGetItemType>Content</NuGetItemType>
+      <Pack>false</Pack>
+      <Private>False</Private>
+      <Link>Resources\Roboto\RobotoCondensed-LightItalic.ttf</Link>
+    </Content>
+    <Content Include="$(NuGetPackageRoot)materialdesignthemes\5.4.0\contentFiles\any\net10.0-windows7.0\Resources\Roboto\RobotoCondensed-Regular.ttf" Condition="Exists('$(NuGetPackageRoot)materialdesignthemes\5.4.0\contentFiles\any\net10.0-windows7.0\Resources\Roboto\RobotoCondensed-Regular.ttf')">
+      <NuGetPackageId>MaterialDesignThemes</NuGetPackageId>
+      <NuGetPackageVersion>5.4.0</NuGetPackageVersion>
+      <NuGetItemType>Content</NuGetItemType>
+      <Pack>false</Pack>
+      <Private>False</Private>
+      <Link>Resources\Roboto\RobotoCondensed-Regular.ttf</Link>
+    </Content>
+  </ItemGroup>
   <ImportGroup Condition=" '$(ExcludeRestorePackageImports)' != 'true' ">
     <Import Project="$(NuGetPackageRoot)entityframework\6.4.4\buildTransitive\netcoreapp3.0\EntityFramework.props" Condition="Exists('$(NuGetPackageRoot)entityframework\6.4.4\buildTransitive\netcoreapp3.0\EntityFramework.props')" />
     <Import Project="$(NuGetPackageRoot)microsoft.entityframeworkcore\10.0.13\buildTransitive\net10.0\Microsoft.EntityFrameworkCore.props" Condition="Exists('$(NuGetPackageRoot)microsoft.entityframeworkcore\10.0.13\buildTransitive\net10.0\Microsoft.EntityFrameworkCore.props')" />
@@ -19,5 +197,7 @@
   <PropertyGroup Condition=" '$(ExcludeRestorePackageImports)' != 'true' ">
     <PkgEntityFramework Condition=" '$(PkgEntityFramework)' == '' ">C:\Users\pass\.nuget\packages\entityframework\6.4.4</PkgEntityFramework>
     <PkgSystem_Data_SQLite_EF6 Condition=" '$(PkgSystem_Data_SQLite_EF6)' == '' ">C:\Users\pass\.nuget\packages\system.data.sqlite.ef6\1.0.115.5</PkgSystem_Data_SQLite_EF6>
+    <PkgMicrosoft_Xaml_Behaviors_Wpf Condition=" '$(PkgMicrosoft_Xaml_Behaviors_Wpf)' == '' ">C:\Users\pass\.nuget\packages\microsoft.xaml.behaviors.wpf\1.1.142</PkgMicrosoft_Xaml_Behaviors_Wpf>
+    <PkgMaterialDesignThemes Condition=" '$(PkgMaterialDesignThemes)' == '' ">C:\Users\pass\.nuget\packages\materialdesignthemes\5.4.0</PkgMaterialDesignThemes>
   </PropertyGroup>
 </Project>

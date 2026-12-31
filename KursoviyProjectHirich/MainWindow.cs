@@ -17,15 +17,17 @@ namespace KursoviyProjectHirich
             try
             {
                 string url = string.Format(CultureInfo.InvariantCulture,
-                    "https://nominatim.openstreetmap.org/reverse?format=json&lat={0}&lon={1}&zoom=18&addressdetails=1",
+                    "https://nominatim.openstreetmap.org/reverse?format=json&lat={0}&lon={1}&zoom=18&addressdetails=1&accept-language=uk",
                     lat, lng);
 
                 using (var webClient = new WebClient())
                 {
-                    webClient.Headers.Add("User-Agent", "CargoTransportationApp/1.0");
+                    webClient.Headers.Add("User-Agent", "ProLogicCargoApp/1.0 (student-project)");
+                    webClient.Headers.Add("Accept-Language", "uk-UA,uk;q=0.9");
                     webClient.Encoding = System.Text.Encoding.UTF8;
 
                     string json = webClient.DownloadString(url);
+                    json = System.Text.RegularExpressions.Regex.Unescape(json);
 
                     if (json.Contains("\"road\":"))
                     {
@@ -34,12 +36,13 @@ namespace KursoviyProjectHirich
                         string city = GetJsonValue(json, "city");
                         if (string.IsNullOrEmpty(city)) city = GetJsonValue(json, "town");
                         if (string.IsNullOrEmpty(city)) city = GetJsonValue(json, "village");
+                        if (string.IsNullOrEmpty(city)) city = GetJsonValue(json, "municipality");
 
                         string address = road;
                         if (!string.IsNullOrEmpty(houseNumber)) address += ", " + houseNumber;
                         if (!string.IsNullOrEmpty(city)) address += " (" + city + ")";
 
-                        return string.IsNullOrEmpty(address) ? $"{lat:F4}, {lng:F4}" : address;
+                        return string.IsNullOrEmpty(address) ? $"{lat.ToString("F4", CultureInfo.InvariantCulture)}, {lng.ToString("F4", CultureInfo.InvariantCulture)}" : address;
                     }
                     else if (json.Contains("\"display_name\":"))
                     {
@@ -87,7 +90,7 @@ namespace KursoviyProjectHirich
             return OpenStreetMapProvider.Instance.GetPoint(input, out _);
         }
 
-        public double GetDistanceInKm(PointLatLng p1, PointLatLng p2)
+        public static double GetDistanceInKm(PointLatLng p1, PointLatLng p2)
         {
             double r = 6371;
             double dLat = ToRadians(p2.Lat - p1.Lat);
@@ -101,9 +104,9 @@ namespace KursoviyProjectHirich
             return r * c;
         }
 
-        private double ToRadians(double val) => (Math.PI / 180) * val;
+        private static double ToRadians(double val) => (Math.PI / 180) * val;
 
-        public (double totalPrice, int hours, int minutes) CalculateOrderDetails(double distanceKm, Driver driver)
+        public static (double totalPrice, int hours, int minutes) CalculateOrderDetails(double distanceKm, Driver driver)
         {
             if (driver == null || distanceKm <= 0)
                 return (0, 0, 0);
@@ -123,7 +126,7 @@ namespace KursoviyProjectHirich
             return (totalPrice, hours, minutes);
         }
 
-        public (bool weightExceeded, bool volumeExceeded) ValidateCargoParams(string weightText, string volumeText)
+        public static (bool weightExceeded, bool volumeExceeded) ValidateCargoParams(string weightText, string volumeText)
         {
             double.TryParse(weightText.Replace(',', '.'), NumberStyles.Any, CultureInfo.InvariantCulture, out double w);
             double.TryParse(volumeText.Replace(',', '.'), NumberStyles.Any, CultureInfo.InvariantCulture, out double v);
@@ -145,6 +148,7 @@ namespace KursoviyProjectHirich
             {
                 return db.Orders
                          .AsNoTracking()
+                         .Include(o => o.Driver)
                          .Where(o => o.UserId == UserSession.CurrentUserId)
                          .OrderByDescending(o => o.CreatedAt)
                          .ToList();
@@ -162,7 +166,10 @@ namespace KursoviyProjectHirich
 
         public void SaveBugReportToFile(string category, string priority, string subject, string description)
         {
+            int currentUserId = UserSession.CurrentUserId;
+
             string reportData = $"=== БАГ-РЕПОРТ [{DateTime.Now:dd.MM.yyyy HH:mm}] ===\n" +
+                               $"ID Користувача: {currentUserId}\n" +
                                $"Категорія: {category}\n" +
                                $"Пріоритет: {priority}\n" +
                                $"Тема: {subject}\n" +

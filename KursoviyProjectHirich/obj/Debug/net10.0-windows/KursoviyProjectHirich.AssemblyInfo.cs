@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("KursoviyProjectHirich")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ea63cf9933c918ec476e2a07e5957289aa00db98")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d51b0e32239f2cd6e14dccde524b1c1a677b2fcf")]
 [assembly: System.Reflection.AssemblyProductAttribute("KursoviyProjectHirich")]
 [assembly: System.Reflection.AssemblyTitleAttribute("KursoviyProjectHirich")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

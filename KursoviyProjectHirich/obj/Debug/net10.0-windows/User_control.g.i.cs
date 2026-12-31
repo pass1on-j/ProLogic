@@ -68,7 +68,7 @@ namespace KursoviyProjectHirich {
                 return;
             }
             _contentLoaded = true;
-            System.Uri resourceLocater = new System.Uri("/KursoviyProjectHirich;component/user_control.xaml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/KursoviyProjectHirich;V1.0.0.0;component/user_control.xaml", System.UriKind.Relative);
             
             #line 1 "..\..\..\User_control.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);

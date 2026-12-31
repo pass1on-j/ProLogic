@@ -1,34 +1,54 @@
-=== БАГ-РЕПОРТ [21.10.2026 21:23] ===
-Тема: OIYOY
-Опис:
-123333312
-===========================================
-
-=== БАГ-РЕПОРТ [22.10.2026 10:53] ===
-Тема: Розбита банка
-Опис:
-Я відправила мамі банку помідорів із Варшави а вони приїхали розбиті!!!
-===========================================
-
-=== БАГ-РЕПОРТ [22.10.2026 10:55] ===
-Тема: 123
-Опис:
-f;koahwjkfhgkjahwhfjkahfjhajkhfjkHFJKAHWJKFHJKAHJFKHAWKJFHAJKWHFJKAHWFJKHAWJKFHAJKFHAJKWHFKJAHWJKFHAWJKFHJKAWHFJKHAWKJFHAJKWHFJKHAWJKFHAJKWHFJKAWHFJKHAWJKFHJKAWHFJKHAWJFHJAWHFAWHFHAWFJAHWJKFHAKJWFHAKJWHFKAWHFKJAWHFJAHWFJKHAWJKFHAWJKFHJKAWHFJKAWHFJKAWHFJKAWHFJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJ
-===========================================
-
-=== БАГ-РЕПОРТ [22.10.2026 11:03] ===
+=== БАГ-РЕПОРТ [16.11.2026 23:16] ===
+ID Користувача: 1
 Категорія: Розрахунок вартості
 Пріоритет: Критичний
-Тема: мене обманули!
+Тема: 2222222
 Опис:
-ви шарлатани, закривайте проект! ГАДИ!
+2
 ===========================================
 
-=== БАГ-РЕПОРТ [22.10.2026 14:15] ===
-Категорія: Розрахунок вартості
-Пріоритет: Критичний
+=== БАГ-РЕПОРТ [19.11.2026 12:50] ===
+ID Користувача: 1
+Категорія: Інше
+Пріоритет: Високий
+Тема: дуже дорого!
+Опис:
+видаляй програму!
+===========================================
+
+=== БАГ-РЕПОРТ [19.11.2026 14:20] ===
+ID Користувача: 1
+Категорія: Інтерфейс / Дизайн
+Пріоритет: Середній
 Тема: 123
 Опис:
-123123
+ВИДАЛЯЙ ПРОГРАМУ!"
+===========================================
+
+=== БАГ-РЕПОРТ [19.11.2026 16:28] ===
+ID Користувача: 1
+Категорія: Інтерфейс / Дизайн
+Пріоритет: Середній
+Тема: 123
+Опис:
+123
+===========================================
+
+=== БАГ-РЕПОРТ [29.12.2026 12:37] ===
+ID Користувача: 1
+Категорія: Інтерфейс / Дизайн
+Пріоритет: Середній
+Тема: 123
+Опис:
+123
+===========================================
+
+=== БАГ-РЕПОРТ [29.12.2026 12:39] ===
+ID Користувача: 1
+Категорія: Інтерфейс / Дизайн
+Пріоритет: Середній
+Тема: 123
+Опис:
+123
 ===========================================
 
